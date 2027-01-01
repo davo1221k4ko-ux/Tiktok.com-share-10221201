@@ -1,0 +1,86 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>tiktok.fake</title>
+<meta property="og:title" content="tiktok.fake">
+<meta property="og:description" content="Tap to open video">
+<style>
+  body {
+    background: #000;
+    color: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    padding: 40px 16px;
+    margin: 0;
+  }
+  h1 { font-size: 30px; margin: 0 0 10px; }
+  p { color: #bbb; font-size: 16px; line-height: 1.4; margin: 0 0 24px; }
+  a {
+    display: block;
+    max-width: 320px;
+    margin: 10px auto;
+    padding: 12px;
+    color: #fff;
+    background: #222;
+    border: 1px solid #444;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+  }
+  a:active { background: #333; }
+  button {
+    margin-top: 10px;
+    padding: 12px 22px;
+    background: #fe2c55;
+    color: #fff;
+    border: 0;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 4px;
+  }
+  small { display: block; color: #666; margin-top: 24px; font-size: 12px; }
+</style>
+</head>
+<body>
+
+  <h1>YOU GOT PRANKED</h1>
+  <p>
+    That wasn't TikTok lol.<br>
+    Nothing was hacked or installed. Just a prank.
+  </p>
+
+  <a href="https://www.tiktok.com/@mrrobot.1221" target="_blank">
+    TikTok: @mrrobot.1221
+  </a>
+
+  <a href="https://www.snapchat.com/add/roobot26" target="_blank">
+    Snap: roobot26
+  </a>
+
+  <button onclick="this.textContent='ok bye'">ok</button>
+  <small>close the tab now</small>
+
+  <audio id="snd" src="kk.mp4" preload="auto"></audio>
+
+  <script>
+    var snd = document.getElementById("snd");
+
+    function tryPlay() {
+      snd.play().catch(function(){});
+    }
+
+    tryPlay();
+
+    document.addEventListener("click", function () {
+      tryPlay();
+    }, { once: true });
+
+    document.addEventListener("touchstart", function () {
+      tryPlay();
+    }, { once: true });
+  </script>
+
+</body>
+</html>
